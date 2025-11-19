@@ -1,0 +1,23 @@
+body{
+	background-color: darkgray;
+}
+
+li{
+	display: inline;
+	padding: 10px;
+}
+
+h3{
+	display: inline;
+	padding-left: 10px;
+}
+
+#nav{
+	display: inline-block;
+	padding-left: 1175px;
+}
+
+header{
+	background-color: #333333;
+	color: white;
+}
